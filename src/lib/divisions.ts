@@ -1,0 +1,74 @@
+export type Division = {
+  slug: string;
+  name: string;
+  sector: string;
+  summary: string;
+  highlights: string[];
+};
+
+export const divisions: Division[] = [
+  {
+    slug: "sanduff-oil-gas",
+    name: "Sanduff Oil & Gas",
+    sector: "Oil & Gas",
+    summary:
+      "Specializes in the importation, storage, marketing, and distribution of petroleum products across Nigeria.",
+    highlights: [
+      "Energy security with a focus on minimizing environmental impact",
+      "A robust distribution network reaching urban and remote areas",
+      "High standards of quality control and regulatory compliance",
+      "Investment in renewable energy solutions for sector sustainability",
+    ],
+  },
+  {
+    slug: "northoak-global-investment",
+    name: "Northoak Global Investment Limited",
+    sector: "Logistics",
+    summary:
+      "A key player in petroleum logistics and transportation, ensuring efficient delivery of petroleum products across Nigeria, particularly in the northern region.",
+    highlights: [
+      "Bulk petroleum transportation with modern, well-maintained tankers",
+      "General contracts, procurement, and supply of goods to various industries",
+      "Logistics solutions prioritizing safety, efficiency, and compliance",
+    ],
+  },
+  {
+    slug: "suncity-integrated-resources",
+    name: "Suncity Integrated Resources Limited",
+    sector: "Real Estate & Property Development",
+    summary:
+      "A premier real estate firm engaged in the development, management, and investment of residential, commercial, and mixed-use properties.",
+    highlights: [
+      "Luxury and affordable housing projects designed for modern living",
+      "Commercial property development to support business growth",
+      "Sustainable real estate solutions with a focus on conservation",
+      "Property management services to ensure long-term asset value",
+    ],
+  },
+  {
+    slug: "zaina-nigeria",
+    name: "Zaina Nigeria Limited",
+    sector: "Construction & Infrastructure",
+    summary:
+      "A full-service construction and engineering company providing top-tier infrastructure solutions.",
+    highlights: [
+      "Project planning, design, and execution across residential, commercial, and industrial structures",
+      "General contracting and procurement for large-scale development projects",
+      "Road and infrastructure development to support economic growth",
+      "Strict adherence to safety, quality, and environmental standards",
+    ],
+  },
+  {
+    slug: "mudago-computers",
+    name: "Mudago Computers Limited",
+    sector: "IT Consulting & Technology Solutions",
+    summary:
+      "A cutting-edge IT consulting and technology solutions provider, offering innovative services to businesses of all sizes.",
+    highlights: [
+      "Cybersecurity and network infrastructure solutions",
+      "IT outsourcing and managed services for business efficiency",
+      "Custom software development and system integration",
+      "Cloud computing solutions to drive digital transformation",
+    ],
+  },
+];
