@@ -3,7 +3,7 @@
 import { useRef, type MouseEvent } from "react";
 import { motion, useMotionValue, useSpring } from "framer-motion";
 import type { Division } from "@/lib/divisions";
-import { DivisionIcon } from "@/components/DivisionIcons";
+import DivisionLogo from "@/components/DivisionLogo";
 
 type TiltTabProps = {
   division: Division;
@@ -65,16 +65,17 @@ export default function TiltTab({
       )}
 
       <div className="relative z-10 flex items-center gap-4">
-        <DivisionIcon
-          slug={division.slug}
-          className={`h-6 w-6 shrink-0 ${
-            active ? "text-white" : "text-gold-400"
+        <DivisionLogo
+          division={division}
+          size={28}
+          iconClassName={`h-6 w-6 shrink-0 ${
+            active ? "text-white" : "text-orange-400"
           }`}
         />
         <div>
           <p
             className={`text-[11px] font-semibold uppercase tracking-wide ${
-              active ? "text-white/70" : "text-gold-400"
+              active ? "text-white/70" : "text-orange-400"
             }`}
           >
             {division.sector}

@@ -45,7 +45,7 @@ export default function CustomCursor() {
     <>
       <motion.div
         style={{ left: x, top: y }}
-        className="pointer-events-none fixed z-[100] h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold-400"
+        className="pointer-events-none fixed z-[100] h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-orange-400"
       />
       <motion.div
         style={{ left: ringX, top: ringY }}
@@ -54,7 +54,7 @@ export default function CustomCursor() {
           opacity: hovering ? 0.5 : 0.8,
         }}
         transition={{ duration: 0.25 }}
-        className="pointer-events-none fixed z-[100] h-8 w-8 -translate-x-1/2 -translate-y-1/2 rounded-full border border-gold-300"
+        className="pointer-events-none fixed z-[100] h-8 w-8 -translate-x-1/2 -translate-y-1/2 rounded-full border border-orange-300"
       />
     </>
   );

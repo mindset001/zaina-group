@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { divisions } from "@/lib/divisions";
 import TiltTab from "@/components/TiltTab";
-import { DivisionIcon } from "@/components/DivisionIcons";
+import DivisionLogo from "@/components/DivisionLogo";
+import Magnetic from "@/components/Magnetic";
 
 const AUTO_ADVANCE_MS = 6000;
 
@@ -45,7 +46,7 @@ export default function DivisionsShowcase() {
         ))}
       </div>
 
-      <div className="relative min-h-[420px] overflow-hidden rounded-lg border border-navy-900/10 bg-white p-8 lg:p-12">
+      <div className="relative min-h-[420px] overflow-hidden rounded-lg border border-blue-900/10 bg-white p-8 lg:p-12">
         <motion.div
           key={`glow-${active.slug}`}
           initial={{ opacity: 0 }}
@@ -68,14 +69,18 @@ export default function DivisionsShowcase() {
             <div
               className={`flex h-14 w-14 items-center justify-center rounded-md bg-gradient-to-br ${active.gradient}`}
             >
-              <DivisionIcon slug={active.slug} className="h-7 w-7 text-white" />
+              <DivisionLogo
+                division={active}
+                size={44}
+                iconClassName="h-7 w-7 text-white"
+              />
             </div>
             <p
               className={`mt-5 inline-block bg-gradient-to-r ${active.gradient} bg-clip-text text-xs font-bold uppercase tracking-[0.2em] text-transparent`}
             >
               {active.sector}
             </p>
-            <h3 className="mt-3 text-2xl font-bold text-navy-900 sm:text-3xl">
+            <h3 className="mt-3 text-2xl font-bold text-blue-900 sm:text-3xl">
               {active.name}
             </h3>
             <p className="mt-4 text-base leading-7 text-slate-600">
@@ -98,6 +103,30 @@ export default function DivisionsShowcase() {
                 </motion.li>
               ))}
             </ul>
+
+            <Magnetic className="mt-8">
+              <a
+                href={active.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-hover
+                className={`inline-flex items-center gap-2 rounded-sm bg-gradient-to-br ${active.gradient} px-6 py-3 text-sm font-semibold text-white transition-opacity duration-300 hover:opacity-90`}
+              >
+                Visit Website
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  className="h-4 w-4"
+                  stroke="currentColor"
+                  strokeWidth={2}
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M7 17L17 7" />
+                  <path d="M9 7h8v8" />
+                </svg>
+              </a>
+            </Magnetic>
           </motion.div>
         </AnimatePresence>
       </div>

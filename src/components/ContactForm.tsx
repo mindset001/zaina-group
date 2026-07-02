@@ -40,7 +40,7 @@ export default function ContactForm() {
         <Magnetic>
           <button
             type="submit"
-            className="block rounded-sm bg-navy-900 px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-navy-800"
+            className="block rounded-sm bg-blue-900 px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-blue-800"
           >
             Send Message
           </button>
@@ -52,12 +52,12 @@ export default function ContactForm() {
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.8 }}
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-gold-500"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-orange-500"
             >
               <motion.svg
                 viewBox="0 0 24 24"
                 fill="none"
-                className="h-5 w-5 text-navy-950"
+                className="h-5 w-5 text-blue-950"
               >
                 <motion.path
                   d="M5 13l4 4L19 7"

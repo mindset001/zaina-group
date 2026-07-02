@@ -2,32 +2,34 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #14213d;
-  --color-navy-950: #060f1f;
-  --color-navy-900: #0a1830;
-  --color-navy-50: #eef2f7;
-  --color-navy-800: #0e2342;
-  --color-navy-700: #14375e;
-  --color-navy-600: #1c4a7a;
-  --color-gold-600: #a87b1f;
-  --color-gold-500: #c9972f;
-  --color-gold-400: #d9af52;
-  --color-gold-300: #e8c468;
+  --foreground: #0c2f57;
+  --color-blue-950: #082f49;
+  --color-blue-900: #0c4a6e;
+  --color-blue-50: #eff8ff;
+  --color-blue-800: #075985;
+  --color-blue-700: #0369a1;
+  --color-blue-600: #0284c7;
+  --color-blue-400: #38bdf8;
+  --color-orange-600: #c2410c;
+  --color-orange-500: #f97316;
+  --color-orange-400: #fb923c;
+  --color-orange-300: #fdba74;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-navy-950: var(--color-navy-950);
-  --color-navy-900: var(--color-navy-900);
-  --color-navy-50: var(--color-navy-50);
-  --color-navy-800: var(--color-navy-800);
-  --color-navy-700: var(--color-navy-700);
-  --color-navy-600: var(--color-navy-600);
-  --color-gold-600: var(--color-gold-600);
-  --color-gold-500: var(--color-gold-500);
-  --color-gold-400: var(--color-gold-400);
-  --color-gold-300: var(--color-gold-300);
+  --color-blue-950: var(--color-blue-950);
+  --color-blue-900: var(--color-blue-900);
+  --color-blue-50: var(--color-blue-50);
+  --color-blue-800: var(--color-blue-800);
+  --color-blue-700: var(--color-blue-700);
+  --color-blue-600: var(--color-blue-600);
+  --color-blue-400: var(--color-blue-400);
+  --color-orange-600: var(--color-orange-600);
+  --color-orange-500: var(--color-orange-500);
+  --color-orange-400: var(--color-orange-400);
+  --color-orange-300: var(--color-orange-300);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }

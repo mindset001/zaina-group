@@ -30,7 +30,7 @@ export function FloatingInput({ label, id, required, ...props }: FloatingInputPr
           setHasValue(e.target.value.length > 0);
         }}
         onChange={(e) => setHasValue(e.target.value.length > 0)}
-        className="w-full border-b-2 border-navy-900/15 bg-transparent px-1 pb-2.5 pt-7 text-sm text-navy-900 outline-none transition-colors"
+        className="w-full border-b-2 border-blue-900/15 bg-transparent px-1 pb-2.5 pt-7 text-sm text-blue-900 outline-none transition-colors"
         {...props}
       />
       <motion.label
@@ -38,7 +38,7 @@ export function FloatingInput({ label, id, required, ...props }: FloatingInputPr
         animate={{
           top: active ? "0.15rem" : "1.15rem",
           fontSize: active ? "0.7rem" : "0.875rem",
-          color: focused ? "var(--color-gold-600)" : "rgba(20,33,61,0.5)",
+          color: focused ? "var(--color-orange-600)" : "rgba(20,33,61,0.5)",
         }}
         transition={labelTransition}
         className="pointer-events-none absolute left-1 font-medium"
@@ -50,7 +50,7 @@ export function FloatingInput({ label, id, required, ...props }: FloatingInputPr
         initial={false}
         animate={{ scaleX: focused ? 1 : 0 }}
         transition={{ duration: 0.25 }}
-        className="absolute bottom-0 left-0 h-0.5 w-full origin-left bg-gold-500"
+        className="absolute bottom-0 left-0 h-0.5 w-full origin-left bg-orange-500"
       />
     </div>
   );
@@ -74,7 +74,7 @@ export function FloatingTextarea({ label, id, required, ...props }: FloatingText
           setHasValue(e.target.value.length > 0);
         }}
         onChange={(e) => setHasValue(e.target.value.length > 0)}
-        className="w-full resize-none border-b-2 border-navy-900/15 bg-transparent px-1 pb-2.5 pt-7 text-sm text-navy-900 outline-none transition-colors"
+        className="w-full resize-none border-b-2 border-blue-900/15 bg-transparent px-1 pb-2.5 pt-7 text-sm text-blue-900 outline-none transition-colors"
         {...props}
       />
       <motion.label
@@ -82,7 +82,7 @@ export function FloatingTextarea({ label, id, required, ...props }: FloatingText
         animate={{
           top: active ? "0.15rem" : "1.15rem",
           fontSize: active ? "0.7rem" : "0.875rem",
-          color: focused ? "var(--color-gold-600)" : "rgba(20,33,61,0.5)",
+          color: focused ? "var(--color-orange-600)" : "rgba(20,33,61,0.5)",
         }}
         transition={labelTransition}
         className="pointer-events-none absolute left-1 font-medium"
@@ -94,7 +94,7 @@ export function FloatingTextarea({ label, id, required, ...props }: FloatingText
         initial={false}
         animate={{ scaleX: focused ? 1 : 0 }}
         transition={{ duration: 0.25 }}
-        className="absolute bottom-0 left-0 h-0.5 w-full origin-left bg-gold-500"
+        className="absolute bottom-0 left-0 h-0.5 w-full origin-left bg-orange-500"
       />
     </div>
   );

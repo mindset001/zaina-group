@@ -39,9 +39,7 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-navy-950 text-white">
-        <div className="animate-blob absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--color-navy-700),_transparent_60%)]" />
-        <div className="animate-blob-slow absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_rgba(201,151,47,0.18),_transparent_55%)]" />
+      <section className="relative overflow-hidden bg-blue-950 text-white">
         <Hero />
       </section>
 
@@ -51,12 +49,12 @@ export default function Home() {
       <section className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
         <div className="grid gap-16 lg:grid-cols-2 lg:items-start">
           <Reveal>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-gold-600">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-orange-600">
               About Us
             </p>
-            <h2 className="mt-4 text-4xl font-bold leading-tight tracking-tight text-navy-900 sm:text-5xl">
+            <h2 className="mt-4 text-4xl font-bold leading-tight tracking-tight text-blue-900 sm:text-5xl">
               A diversified leader in{" "}
-              <span className="text-gold-600">key economic sectors</span>.
+              <span className="text-orange-600">key economic sectors</span>.
             </h2>
             <p className="mt-8 text-lg leading-8 text-slate-600">
               With over a decade of experience, Zaina Group Limited has
@@ -68,7 +66,7 @@ export default function Home() {
             <Magnetic className="mt-8">
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-navy-800 hover:text-gold-600"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-blue-800 hover:text-orange-600"
               >
                 Learn more about our story →
               </Link>
@@ -84,9 +82,9 @@ export default function Home() {
               <RevealCard
                 key={stat.label}
                 index={i}
-                className={`rounded-md border border-navy-900/10 bg-navy-50 p-7 ${statOffsets[i]}`}
+                className={`rounded-md border border-blue-900/10 bg-blue-50 p-7 ${statOffsets[i]}`}
               >
-                <p className="text-4xl font-bold tracking-tight text-navy-900">
+                <p className="text-4xl font-bold tracking-tight text-blue-900">
                   {stat.value}
                 </p>
                 <p className="mt-2 text-sm text-slate-600">{stat.label}</p>
@@ -97,11 +95,11 @@ export default function Home() {
       </section>
 
       {/* Divisions */}
-      <section id="divisions" className="relative overflow-hidden bg-navy-950 py-24 text-white">
-        <div className="animate-blob-slow absolute inset-0 bg-[radial-gradient(circle_at_top_left,_var(--color-navy-700),_transparent_55%)]" />
+      <section id="divisions" className="relative overflow-hidden bg-blue-950 py-24 text-white">
+        <div className="animate-blob-slow absolute inset-0 bg-[radial-gradient(circle_at_top_left,_var(--color-blue-700),_transparent_55%)]" />
         <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-gold-400">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-orange-400">
               Our Business Divisions
             </p>
             <h2 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">
@@ -118,33 +116,33 @@ export default function Home() {
       {/* Why choose us */}
       <section className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
         <Reveal className="max-w-2xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-gold-600">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-orange-600">
             Why Choose Zaina Group
           </p>
-          <h2 className="mt-4 text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl">
+          <h2 className="mt-4 text-4xl font-bold tracking-tight text-blue-900 sm:text-5xl">
             Built on integrity, quality, and professionalism
           </h2>
         </Reveal>
 
-        <div className="mt-14 divide-y divide-navy-900/10 border-t border-navy-900/10">
+        <div className="mt-14 divide-y divide-blue-900/10 border-t border-blue-900/10">
           {whyChooseUs.map((item, i) => (
             <RevealCard key={item.title} index={i} className="group">
               <div
                 data-cursor-hover
                 className="flex flex-col items-start gap-6 py-8 sm:flex-row sm:items-center"
               >
-                <span className="text-5xl font-bold text-navy-900/10 transition-colors duration-300 group-hover:text-gold-500/30 sm:w-24 sm:text-6xl">
+                <span className="text-5xl font-bold text-blue-900/10 transition-colors duration-300 group-hover:text-orange-500/30 sm:w-24 sm:text-6xl">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <div className="flex-1">
-                  <h3 className="text-lg font-bold text-navy-900 sm:text-xl">
+                  <h3 className="text-lg font-bold text-blue-900 sm:text-xl">
                     {item.title}
                   </h3>
                   <p className="mt-2 max-w-xl text-sm leading-6 text-slate-600">
                     {item.description}
                   </p>
                 </div>
-                <div className="h-px w-12 origin-left scale-x-0 bg-gold-500 transition-transform duration-300 group-hover:scale-x-100 sm:w-16" />
+                <div className="h-px w-12 origin-left scale-x-0 bg-orange-500 transition-transform duration-300 group-hover:scale-x-100 sm:w-16" />
               </div>
             </RevealCard>
           ))}
@@ -152,11 +150,11 @@ export default function Home() {
       </section>
 
       {/* CSR highlight */}
-      <section className="bg-navy-900 text-white">
+      <section className="bg-blue-900 text-white">
         <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <Reveal>
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-gold-400">
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-orange-400">
                 Corporate Social Responsibility
               </p>
               <h2 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">
@@ -171,7 +169,7 @@ export default function Home() {
               <Magnetic className="mt-6">
                 <Link
                   href="/about#csr"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-gold-400 hover:text-gold-300"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-orange-400 hover:text-orange-300"
                 >
                   See our CSR initiatives →
                 </Link>
@@ -182,28 +180,28 @@ export default function Home() {
                 index={0}
                 className="col-span-2 rounded-md border border-white/10 bg-white/5 p-6 text-sm font-medium leading-6 sm:col-span-1 sm:row-span-2"
               >
-                <p className="text-3xl font-bold text-gold-400">01</p>
+                <p className="text-3xl font-bold text-orange-400">01</p>
                 <p className="mt-3">Education & Youth Empowerment</p>
               </RevealCard>
               <RevealCard
                 index={1}
                 className="rounded-md border border-white/10 bg-white/5 p-6 text-sm font-medium leading-6"
               >
-                <p className="text-2xl font-bold text-gold-400">02</p>
+                <p className="text-2xl font-bold text-orange-400">02</p>
                 <p className="mt-2">Environmental Sustainability</p>
               </RevealCard>
               <RevealCard
                 index={2}
                 className="rounded-md border border-white/10 bg-white/5 p-6 text-sm font-medium leading-6"
               >
-                <p className="text-2xl font-bold text-gold-400">03</p>
+                <p className="text-2xl font-bold text-orange-400">03</p>
                 <p className="mt-2">Community Development</p>
               </RevealCard>
               <RevealCard
                 index={3}
                 className="col-span-2 rounded-md border border-white/10 bg-white/5 p-6 text-sm font-medium leading-6 sm:col-span-1"
               >
-                <p className="text-2xl font-bold text-gold-400">04</p>
+                <p className="text-2xl font-bold text-orange-400">04</p>
                 <p className="mt-2">Health & Well-being</p>
               </RevealCard>
             </div>
@@ -217,14 +215,14 @@ export default function Home() {
           <div className="relative overflow-hidden rounded-md p-[2px]">
             <div
               aria-hidden
-              className="absolute -inset-[60%] animate-spin-slow bg-[conic-gradient(from_0deg,_var(--color-gold-300),_var(--color-navy-700),_var(--color-gold-300))]"
+              className="absolute -inset-[60%] animate-spin-slow bg-[conic-gradient(from_0deg,_var(--color-orange-300),_var(--color-blue-700),_var(--color-orange-300))]"
             />
-            <div className="relative flex flex-col items-start justify-between gap-6 rounded-md bg-gold-500 p-10 sm:flex-row sm:items-center lg:p-14">
+            <div className="relative flex flex-col items-start justify-between gap-6 rounded-md bg-orange-500 p-10 sm:flex-row sm:items-center lg:p-14">
               <div>
-                <h2 className="text-3xl font-bold tracking-tight text-navy-950 sm:text-4xl">
+                <h2 className="text-3xl font-bold tracking-tight text-blue-950 sm:text-4xl">
                   Let&rsquo;s build a sustainable future together.
                 </h2>
-                <p className="mt-3 text-sm text-navy-900/80">
+                <p className="mt-3 text-sm text-blue-900/80">
                   Reach out to us today for business inquiries and
                   partnerships.
                 </p>
@@ -232,7 +230,7 @@ export default function Home() {
               <Magnetic>
                 <Link
                   href="/contact"
-                  className="block shrink-0 rounded-sm bg-navy-950 px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-navy-900"
+                  className="block shrink-0 rounded-sm bg-blue-950 px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-blue-900"
                 >
                   Get in Touch
                 </Link>

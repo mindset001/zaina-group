@@ -1,20 +1,20 @@
 import Link from "next/link";
+import Image from "next/image";
 import { divisions } from "@/lib/divisions";
 
 export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-navy-950 text-white">
+    <footer className="bg-blue-950 text-white">
       <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
         <div className="grid gap-12 md:grid-cols-4">
           <div>
             <Link href="/" className="flex items-center gap-2">
-              <span className="flex h-10 w-10 items-center justify-center rounded-sm bg-gold-500 text-lg font-bold text-navy-950">
-                Z
-              </span>
+              <Image src="/logo.png" alt="Zaina Group" width={91} height={74} className="h-9 w-auto" />
               <span className="text-lg font-bold tracking-tight">
-                ZAINA GROUP
+                <span className="text-blue-400">ZAINA</span>{" "}
+                <span className="text-orange-400">GROUP</span>
               </span>
             </Link>
             <p className="mt-4 text-sm leading-6 text-white/60">
@@ -24,7 +24,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-gold-400">
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-orange-400">
               Our Divisions
             </h3>
             <ul className="mt-4 space-y-2 text-sm text-white/70">
@@ -35,27 +35,27 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-gold-400">
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-orange-400">
               Quick Links
             </h3>
             <ul className="mt-4 space-y-2 text-sm text-white/70">
               <li>
-                <Link href="/about" className="hover:text-gold-300">
+                <Link href="/about" className="hover:text-orange-300">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/#divisions" className="hover:text-gold-300">
+                <Link href="/#divisions" className="hover:text-orange-300">
                   Business Divisions
                 </Link>
               </li>
               <li>
-                <Link href="/about#csr" className="hover:text-gold-300">
+                <Link href="/about#csr" className="hover:text-orange-300">
                   Corporate Social Responsibility
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-gold-300">
+                <Link href="/contact" className="hover:text-orange-300">
                   Contact Us
                 </Link>
               </li>
@@ -63,7 +63,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-gold-400">
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-orange-400">
               Contact
             </h3>
             <ul className="mt-4 space-y-3 text-sm text-white/70">
@@ -71,7 +71,7 @@ export default function Footer() {
               <li>
                 <a
                   href="mailto:info@zainagroupng.com"
-                  className="hover:text-gold-300"
+                  className="hover:text-orange-300"
                 >
                   info@zainagroupng.com
                 </a>

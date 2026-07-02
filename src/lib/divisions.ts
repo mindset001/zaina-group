@@ -6,6 +6,8 @@ export type Division = {
   highlights: string[];
   gradient: string;
   glow: string;
+  website: string;
+  logo?: string;
 };
 
 export const divisions: Division[] = [
@@ -15,6 +17,8 @@ export const divisions: Division[] = [
     sector: "Oil & Gas",
     gradient: "from-amber-500 to-orange-700",
     glow: "rgba(217,119,6,0.35)",
+    website: "https://sanduff-oil.vercel.app/",
+    logo: "/sanduff.jpeg",
     summary:
       "Specializes in the importation, storage, marketing, and distribution of petroleum products across Nigeria.",
     highlights: [
@@ -30,6 +34,8 @@ export const divisions: Division[] = [
     sector: "Logistics",
     gradient: "from-sky-500 to-blue-700",
     glow: "rgba(2,132,199,0.35)",
+    website: "https://northoak.vercel.app/",
+    logo: "/northoak.jpeg",
     summary:
       "A key player in petroleum logistics and transportation, ensuring efficient delivery of petroleum products across Nigeria, particularly in the northern region.",
     highlights: [
@@ -44,6 +50,7 @@ export const divisions: Division[] = [
     sector: "Real Estate & Property Development",
     gradient: "from-emerald-500 to-teal-700",
     glow: "rgba(13,148,136,0.35)",
+    website: "https://suncity-ashen.vercel.app/",
     summary:
       "A premier real estate firm engaged in the development, management, and investment of residential, commercial, and mixed-use properties.",
     highlights: [
@@ -59,6 +66,8 @@ export const divisions: Division[] = [
     sector: "Construction & Infrastructure",
     gradient: "from-orange-500 to-red-700",
     glow: "rgba(194,65,12,0.35)",
+    website: "https://zaina-limited.vercel.app/",
+    logo: "/logo.png",
     summary:
       "A full-service construction and engineering company providing top-tier infrastructure solutions.",
     highlights: [
@@ -74,6 +83,8 @@ export const divisions: Division[] = [
     sector: "IT Consulting & Technology Solutions",
     gradient: "from-violet-500 to-purple-700",
     glow: "rgba(126,34,206,0.35)",
+    website: "https://mudango.vercel.app/",
+    logo: "/mudango.jpeg",
     summary:
       "A cutting-edge IT consulting and technology solutions provider, offering innovative services to businesses of all sizes.",
     highlights: [

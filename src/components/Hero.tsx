@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion, useScroll, useTransform, type Variants } from "framer-motion";
 import Magnetic from "@/components/Magnetic";
 
@@ -27,19 +28,27 @@ export default function Hero() {
     target: ref,
     offset: ["start start", "end start"],
   });
-  const watermarkY = useTransform(scrollYProgress, [0, 1], [0, 140]);
+  const imageY = useTransform(scrollYProgress, [0, 1], [0, 120]);
   const contentY = useTransform(scrollYProgress, [0, 1], [0, 60]);
-  const watermarkOpacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
 
   return (
     <div ref={ref} className="relative">
-      <motion.p
+      <motion.div
         aria-hidden
-        style={{ y: watermarkY, opacity: watermarkOpacity }}
-        className="pointer-events-none absolute -top-6 left-1/2 w-full -translate-x-1/2 select-none text-center text-[22vw] font-bold leading-none tracking-tight text-white/[0.04] sm:text-[16vw]"
+        style={{ y: imageY }}
+        className="absolute -inset-y-16 inset-x-0"
       >
-        ZAINA
-      </motion.p>
+        <Image
+          src="/images/hero-refinery.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+      </motion.div>
+      <div className="absolute inset-0 bg-blue-950/55" />
+      <div className="absolute inset-0 bg-gradient-to-r from-blue-950 via-blue-950/45 to-transparent" />
 
       <motion.div
         variants={container}
@@ -50,17 +59,18 @@ export default function Hero() {
       >
         <motion.p
           variants={item}
-          className="text-sm font-semibold uppercase tracking-[0.3em] text-gold-400"
+          className="text-sm font-semibold uppercase tracking-[0.3em] text-orange-400"
         >
           Founded 2009 · Abuja, Nigeria
         </motion.p>
         <motion.h1
           variants={item}
-          className="mt-6 max-w-4xl text-5xl font-bold leading-[0.95] tracking-tight sm:text-7xl lg:text-8xl"
+          className="mt-6 max-w-4xl text-5xl font-bold leading-[0.95] tracking-tight text-white sm:text-7xl lg:text-8xl"
         >
-          Building progress
+          Driving Nigeria&rsquo;s economy
           <br />
-          across <span className="text-gold-400">five</span> industries.
+          through strategic{" "}
+          <span className="text-orange-400">diversification.</span>
         </motion.h1>
         <motion.p
           variants={item}
@@ -75,7 +85,7 @@ export default function Hero() {
           <Magnetic>
             <Link
               href="/#divisions"
-              className="block rounded-sm bg-gold-500 px-7 py-3.5 text-sm font-semibold text-navy-950 transition-colors duration-300 hover:bg-gold-400"
+              className="block rounded-sm bg-orange-500 px-7 py-3.5 text-sm font-semibold text-blue-950 transition-colors duration-300 hover:bg-orange-400"
             >
               Explore Our Divisions
             </Link>
