@@ -51,6 +51,7 @@ export const divisions: Division[] = [
     gradient: "from-emerald-500 to-teal-700",
     glow: "rgba(13,148,136,0.35)",
     website: "https://suncity-ashen.vercel.app/",
+    logo: "/suncity.png",
     summary:
       "A premier real estate firm engaged in the development, management, and investment of residential, commercial, and mixed-use properties.",
     highlights: [
