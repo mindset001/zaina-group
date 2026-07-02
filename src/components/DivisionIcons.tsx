@@ -33,7 +33,7 @@ const iconPaths: Record<string, string[]> = {
     "M11 21V10a1 1 0 011-1h6a1 1 0 011 1v11",
   ],
   "zaina-nigeria": ["M7 21V4", "M4 21h7", "M7 6h11v4", "M7 10h6"],
-  "mudago-computers": [
+  "mudango-computers": [
     "M7 7h10v10H7z",
     "M9 3v3M13 3v3M9 18v3M13 18v3M3 9h3M3 13h3M18 9h3M18 13h3",
   ],

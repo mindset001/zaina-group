@@ -79,8 +79,8 @@ export const divisions: Division[] = [
     ],
   },
   {
-    slug: "mudago-computers",
-    name: "Mudago Computers Limited",
+    slug: "mudango-computers",
+    name: "Mudango Computers Limited",
     sector: "IT Consulting & Technology Solutions",
     gradient: "from-violet-500 to-purple-700",
     glow: "rgba(126,34,206,0.35)",
